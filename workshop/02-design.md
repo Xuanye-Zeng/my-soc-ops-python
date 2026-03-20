@@ -17,7 +17,7 @@ Use **Plan Mode** to start any bigger work item. Iterate on the plan (2+ times!)
 ### Steps
 
 1. In Chat, switch to **Plan Mode** (toggle at bottom)
-2. Enter your vision:
+2. Enter your vision
    ```
    Let's do a full redesign. Make it [YOUR THEME]
    ```
